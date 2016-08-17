@@ -1,2 +1,2 @@
 Welcome to the tanking-1988.github.com wiki!  
-[a](https://github.com/Tanking-1988/tanking-1988.github.com.wiki.git）
+[aaa](https://github.com/Tanking-1988/tanking-1988.github.com/wiki/aaa)
